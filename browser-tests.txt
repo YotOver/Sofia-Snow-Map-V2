@@ -1,0 +1,10 @@
+cr 1366 800 V2 ready 1.31
+PASS 1366 cr 2
+wk 393 852 V2 ready 1.23
+PASS 393 wk 2
+cr 360 740 V1 ready 0.77
+PASS 360 cr 1
+wk 1240 880 V1 ready 1.32
+PASS 1240 wk 1
+cr 320 620 V2 ready 0.75
+PASS 320 cr 2
